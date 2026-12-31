@@ -310,3 +310,10 @@ body.detail .header-inner { border-bottom: 1px solid var(--line); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; animation: none !important; }
 }
+html {
+  scrollbar-gutter: stable;
+}
+
+.header-inner {
+  border-bottom: 1px solid transparent;
+}
